@@ -1,0 +1,35 @@
+PC-008963 VERIFICATION PASSED
+data_files: 6 gz_bytes=9957187 raw_bytes=30647738
+completeness: 4 shards, 512/512 complete, 16896 snapshots, 16 strata x 32 realizations
+max_gauss_err: 6.5949e-19 (bound <= 1.0000e-17)
+max_divB_err: 4.0667e-18 (bound <= 1.0000e-17)
+max_Etot_accounting_resid: 6.2800e-11 (bound <= 1.0000e-09)
+max_random_decomp_resid: 1.0000e-11 (bound <= 1.0000e-09)
+max_momentum_drift: 2.9772e-06 (bound <= 5.0000e-06)
+spec_sum_range: [1.982093, 1.982388] (analytic 1.982227)
+pert_0.024: dEtot(ppc16/32)=0.1725%/0.0860% (ratio=2.0057) jet_e(16/32)=1.4202 bulk_e_jump(16/32)=1.9615
+pert_0.024_Lz4_minus_Lz1_ppc32: dFend=-0.000345+/-0.000078 (t=-4.419) dRpk=-0.00134 (t=-1.871)
+pert_0.120: dEtot(ppc16/32)=0.1742%/0.0877% (ratio=1.9859) jet_e(16/32)=1.3527 bulk_e_jump(16/32)=1.8648
+pert_0.120_Lz4_minus_Lz1_ppc32: dFend=-0.000027+/-0.000085 (t=-0.321) dRpk=-0.00099 (t=-1.691)
+strata_summary_ppc32:
+  case=0 Lz=1.0 pert=0.024 F0=0.01088 Fend=0.01347+/-0.00007 dF/psi=0.0216 Rpk/B02=0.0090 Rpk/Bxa2=0.0112 dEb=-0.00006 dEt/|dEb|=0.180
+  case=1 Lz=2.0 pert=0.024 F0=0.01088 Fend=0.01320+/-0.00005 dF/psi=0.0194 Rpk/B02=0.0078 Rpk/Bxa2=0.0097 dEb=-0.00006 dEt/|dEb|=0.174
+  case=2 Lz=3.0 pert=0.024 F0=0.01088 Fend=0.01315+/-0.00004 dF/psi=0.0189 Rpk/B02=0.0079 Rpk/Bxa2=0.0098 dEb=-0.00006 dEt/|dEb|=0.175
+  case=3 Lz=4.0 pert=0.024 F0=0.01088 Fend=0.01313+/-0.00003 dF/psi=0.0187 Rpk/B02=0.0077 Rpk/Bxa2=0.0095 dEb=-0.00006 dEt/|dEb|=0.174
+  case=4 Lz=1.0 pert=0.120 F0=0.05440 Fend=0.05898+/-0.00008 dF/psi=0.0382 Rpk/B02=0.0278 Rpk/Bxa2=0.0344 dEb=-0.00030 dEt/|dEb|=0.037
+  case=5 Lz=2.0 pert=0.120 F0=0.05440 Fend=0.05892+/-0.00005 dF/psi=0.0378 Rpk/B02=0.0272 Rpk/Bxa2=0.0336 dEb=-0.00030 dEt/|dEb|=0.036
+  case=6 Lz=3.0 pert=0.120 F0=0.05440 Fend=0.05900+/-0.00005 dF/psi=0.0384 Rpk/B02=0.0274 Rpk/Bxa2=0.0338 dEb=-0.00030 dEt/|dEb|=0.036
+  case=7 Lz=4.0 pert=0.120 F0=0.05440 Fend=0.05895+/-0.00003 dF/psi=0.0380 Rpk/B02=0.0269 Rpk/Bxa2=0.0332 dEb=-0.00030 dEt/|dEb|=0.036
+tamper_tests_rejected: 12/12
+  REJECTED T1_gauss_law_violation
+  REJECTED T2_divB_violation
+  REJECTED T3_etot_accounting_mismatch
+  REJECTED T4_random_decomp_mismatch
+  REJECTED T5_density_spectrum_violation
+  REJECTED T6_momentum_drift_violation
+  REJECTED T7_flux_range_observable_shift
+  REJECTED T8_compensated_Eb_shift
+  REJECTED T9_nan_Ez_sheet_mean
+  REJECTED T10_incomplete_realization
+  REJECTED T11_ppc16_energy_drift_shift
+  REJECTED T12_ppc32_electron_jet_noise_shift

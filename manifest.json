@@ -1,0 +1,64 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 4598,
+      "sha256": "3caebc5f4388685a9a1a06d15d5b3b00a884971ec955abf624b29ac093771503"
+    },
+    "check_output.txt": {
+      "bytes": 2473,
+      "sha256": "3df1f3161d7dcdce498b24795f85b42584300596859d62f0950dc2997a50f8b9"
+    },
+    "data/manifest.json": {
+      "bytes": 1735,
+      "sha256": "496ff89284052f9df1c063917749ecb7ad3f14d070dd5fd9e4244b7f8e5f88c7"
+    },
+    "data/problem.json.gz": {
+      "bytes": 1341,
+      "sha256": "6ded9fab15a6eb978f6e80d0c7f9341a66e868d4f914188670bca15edd2ca5d9"
+    },
+    "data/results_0.json.gz": {
+      "bytes": 2444775,
+      "sha256": "478e637912a3f80db6c809ed06061553c8bce177409f15e6abd91454a50aa9c9"
+    },
+    "data/results_1.json.gz": {
+      "bytes": 2495676,
+      "sha256": "f4210c6a28415d5f1facb1cf7890b26fe373e24f45dc83d01124cae19f932be3"
+    },
+    "data/results_2.json.gz": {
+      "bytes": 2477702,
+      "sha256": "e97a01950bdaf21c42ca10d9d3c96a044a6bc9fb1b89891365965493558b5403"
+    },
+    "data/results_3.json.gz": {
+      "bytes": 2533089,
+      "sha256": "89f2e3e6b47fc9b59f7cd65d778c610f5784cb461ad6018dca4f147c5f62bc1f"
+    },
+    "data/solve.cpp.gz": {
+      "bytes": 4604,
+      "sha256": "ef7a2512c6fe99dccee63bd32f7187d7dbd6409e2979b7ec973966a49618f2c0"
+    },
+    "log.md": {
+      "bytes": 2321,
+      "sha256": "a6820347a08d3be1140c192d808d9e7bf9e42e0d6ff39860571f4797d032d1d0"
+    },
+    "proof.md": {
+      "bytes": 23319,
+      "sha256": "7f5e52716f23ebf4e3035a69f2c26a711e5dd0084d8fd660d422a5183dfee762"
+    },
+    "summary.json": {
+      "bytes": 20114,
+      "sha256": "367e573d227eb567b19e8bdbd3199606dd630d7c040974bb97ef450e76122257"
+    },
+    "verify.py": {
+      "bytes": 22986,
+      "sha256": "47175b0e37718e7bc3e6eefa957f3490fea8b2aada51f786bb7fc31d01b6c915"
+    },
+    "verify.sh": {
+      "bytes": 83,
+      "sha256": "57c2412af52103ea7ad6845bbc1d47012f76e9eb0743db43d94e420919deecc0"
+    }
+  },
+  "problem_id": "PC-008963",
+  "schema": "pc-repo-manifest-v1",
+  "total_bytes": 10034816,
+  "total_files": 14
+}

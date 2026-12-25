@@ -1,0 +1,45 @@
+{
+  "compression": "gzip -9 -n",
+  "files": {
+    "problem.json.gz": {
+      "gz_bytes": 1341,
+      "gz_sha256": "6ded9fab15a6eb978f6e80d0c7f9341a66e868d4f914188670bca15edd2ca5d9",
+      "raw_bytes": 3168,
+      "raw_sha256": "32d0c0189752237d0c068d6fa9871e6ccbea5eb8cb6bb73b1836f68184e5104e"
+    },
+    "results_0.json.gz": {
+      "gz_bytes": 2444775,
+      "gz_sha256": "478e637912a3f80db6c809ed06061553c8bce177409f15e6abd91454a50aa9c9",
+      "raw_bytes": 7591320,
+      "raw_sha256": "0e24ffab71106dd2c328575e65deb3f5ff41572aff25ff01385a52de7ac8a39e"
+    },
+    "results_1.json.gz": {
+      "gz_bytes": 2495676,
+      "gz_sha256": "f4210c6a28415d5f1facb1cf7890b26fe373e24f45dc83d01124cae19f932be3",
+      "raw_bytes": 7717687,
+      "raw_sha256": "2591562974ba4b5bb85f5e064ab77884e8dd13c8deeb7e1a5441bd929896c5a9"
+    },
+    "results_2.json.gz": {
+      "gz_bytes": 2477702,
+      "gz_sha256": "e97a01950bdaf21c42ca10d9d3c96a044a6bc9fb1b89891365965493558b5403",
+      "raw_bytes": 7596409,
+      "raw_sha256": "7daa1f7d2f6c6f93b586fee3f4142b1346aa72494e5d6804c3df0db24a57aa76"
+    },
+    "results_3.json.gz": {
+      "gz_bytes": 2533089,
+      "gz_sha256": "89f2e3e6b47fc9b59f7cd65d778c610f5784cb461ad6018dca4f147c5f62bc1f",
+      "raw_bytes": 7728351,
+      "raw_sha256": "dbcd831bb1f7bf1a4e7dd689d552ec6d376f7a219e7ba8af8f0a2068514ce402"
+    },
+    "solve.cpp.gz": {
+      "gz_bytes": 4604,
+      "gz_sha256": "ef7a2512c6fe99dccee63bd32f7187d7dbd6409e2979b7ec973966a49618f2c0",
+      "raw_bytes": 10803,
+      "raw_sha256": "f43656dbda721baee2961cadf6a0d6cb3a0f2510bede960bf29fa8dc17764c24"
+    }
+  },
+  "problem_id": "PC-008963",
+  "schema": "pc-data-manifest-v1",
+  "total_gz_bytes": 9957187,
+  "total_raw_bytes": 30647738
+}
