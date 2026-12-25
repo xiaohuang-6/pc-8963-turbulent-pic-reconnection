@@ -1,16 +1,24 @@
 {
   "files": {
     "README.md": {
-      "bytes": 4598,
-      "sha256": "3caebc5f4388685a9a1a06d15d5b3b00a884971ec955abf624b29ac093771503"
+      "bytes": 6574,
+      "sha256": "5c6bce5f9ccdd17190560eef75f01edf484f88bcc8b55a52490174facba0e050"
     },
     "check_output.txt": {
-      "bytes": 2473,
-      "sha256": "3df1f3161d7dcdce498b24795f85b42584300596859d62f0950dc2997a50f8b9"
+      "bytes": 3692,
+      "sha256": "35c37d82a10a700d94a24faa238f514edcc194f3783d56726c935b1448b9c740"
+    },
+    "data/controls_2d.json.gz": {
+      "bytes": 33208,
+      "sha256": "bdbe51b71ebf6c777dd5d1a1bc460cf06c50a21f93c8f82291b85b261989e0ff"
+    },
+    "data/fine_history.json.gz": {
+      "bytes": 225751,
+      "sha256": "7189875db23f6e59658bf338aefd076333585694e9e4869fa203aebde750ce12"
     },
     "data/manifest.json": {
-      "bytes": 1735,
-      "sha256": "496ff89284052f9df1c063917749ecb7ad3f14d070dd5fd9e4244b7f8e5f88c7"
+      "bytes": 2521,
+      "sha256": "7979664adda1d4bb6ae2bf081df5054d9cef302bf9cd2d6b9782a628df855911"
     },
     "data/problem.json.gz": {
       "bytes": 1341,
@@ -36,21 +44,37 @@
       "bytes": 4604,
       "sha256": "ef7a2512c6fe99dccee63bd32f7187d7dbd6409e2979b7ec973966a49618f2c0"
     },
+    "data/unit_tests.json.gz": {
+      "bytes": 1297,
+      "sha256": "9201afebbdde0f9b458df1895324e7730b2028abe6545418e0c86f8b7672a85c"
+    },
+    "diagnostics/run_all.sh": {
+      "bytes": 4377,
+      "sha256": "e3065b1a54f5a251c653044e359b7063c898af03b32a89cc9904e38701f1f5dc"
+    },
+    "diagnostics/run_control.cpp": {
+      "bytes": 7202,
+      "sha256": "de37c697768d1040d2ac295ef034df7aef8a39fe6acbc9f24b7bfa5a47187f67"
+    },
+    "diagnostics/unit_tests.cpp": {
+      "bytes": 11138,
+      "sha256": "3062f1aef5a9f2a1a24853a92b8f9d2e6fce061940fef5b1b9137976f7ffbe60"
+    },
     "log.md": {
-      "bytes": 2321,
-      "sha256": "a6820347a08d3be1140c192d808d9e7bf9e42e0d6ff39860571f4797d032d1d0"
+      "bytes": 3048,
+      "sha256": "593e8edf7dab47a0a1824a80aa6ef0241f7c7485ff74591253581e7394fb2211"
     },
     "proof.md": {
-      "bytes": 23319,
-      "sha256": "7f5e52716f23ebf4e3035a69f2c26a711e5dd0084d8fd660d422a5183dfee762"
+      "bytes": 32976,
+      "sha256": "e27f222b45bed609bb4722d80d354784bee5f72edad969e77660c7be0fa8d467"
     },
     "summary.json": {
-      "bytes": 20114,
-      "sha256": "367e573d227eb567b19e8bdbd3199606dd630d7c040974bb97ef450e76122257"
+      "bytes": 40743,
+      "sha256": "e948b582ab09b8774e222d414d9c17f4f34c29201d31610d2582bcbb04652f2b"
     },
     "verify.py": {
-      "bytes": 22986,
-      "sha256": "47175b0e37718e7bc3e6eefa957f3490fea8b2aada51f786bb7fc31d01b6c915"
+      "bytes": 36243,
+      "sha256": "2576dd0b72d26c1bedd05f47f9832ae0cadfcd331ba10c9c4d4ae364f40ffd5a"
     },
     "verify.sh": {
       "bytes": 83,
@@ -59,6 +83,6 @@
   },
   "problem_id": "PC-008963",
   "schema": "pc-repo-manifest-v1",
-  "total_bytes": 10034816,
-  "total_files": 14
+  "total_bytes": 10366040,
+  "total_files": 20
 }
